@@ -1,0 +1,10 @@
+# Dependencies & Build
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

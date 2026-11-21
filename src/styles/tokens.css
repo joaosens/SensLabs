@@ -1,0 +1,23 @@
+:root {
+  /* Base surfaces (Obsidian / Graphite) */
+  --sl-bg-obsidian: #121214;
+  --sl-bg-graphite: #18181b;
+  --sl-bg-elevated: #1e1e22;
+
+  /* Primary texts (Ice White / Bright Silver) */
+  --sl-text-ice: #fafafa;
+  --sl-text-silver: #e4e4e7;
+
+  /* Accents & borders (Titanium / Steel) */
+  --sl-accent-titanium: #a1a1aa;
+  --sl-accent-steel: #71717a;
+
+  /* Structural blueprint strokes */
+  --sl-border-subtle: rgba(161, 161, 170, 0.16);
+  --sl-border-strong: rgba(228, 228, 231, 0.28);
+  --sl-grid-line: rgba(161, 161, 170, 0.06);
+
+  /* Typography */
+  --sl-font-mono: 'IBM Plex Sans', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sl-font-sans: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}

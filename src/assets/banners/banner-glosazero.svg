@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 104" fill="none">
+  <defs>
+    <pattern id="gz-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" stroke="#a1a1aa" stroke-opacity="0.09" stroke-width="0.75" />
+    </pattern>
+    <linearGradient id="gz-shield" x1="176" y1="22" x2="224" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafafa" />
+      <stop offset="48%" stop-color="#e4e4e7" />
+      <stop offset="100%" stop-color="#71717a" />
+    </linearGradient>
+    <linearGradient id="gz-scan" x1="60" y1="52" x2="340" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#71717a" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e4e4e7" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#71717a" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="399" height="103" rx="8" fill="#121214" fill-opacity="0.5" stroke="#71717a" stroke-opacity="0.28" />
+  <rect x="1" y="1" width="398" height="102" rx="7.5" fill="url(#gz-grid)" />
+
+  <!-- Corner blueprint ticks -->
+  <path d="M12 18V12H18 M382 12H388V18 M12 86V92H18 M382 92H388V86" stroke="#a1a1aa" stroke-opacity="0.45" stroke-width="1" />
+
+  <!-- Left & right audited ledger tracks -->
+  <g stroke="#71717a" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round">
+    <line x1="56" y1="36" x2="132" y2="36" />
+    <line x1="72" y1="52" x2="140" y2="52" />
+    <line x1="56" y1="68" x2="132" y2="68" />
+    <line x1="268" y1="36" x2="344" y2="36" />
+    <line x1="260" y1="52" x2="328" y2="52" />
+    <line x1="268" y1="68" x2="344" y2="68" />
+  </g>
+  <circle cx="148" cy="36" r="2" fill="#a1a1aa" fill-opacity="0.7" />
+  <circle cx="148" cy="68" r="2" fill="#a1a1aa" fill-opacity="0.7" />
+  <circle cx="252" cy="36" r="2" fill="#a1a1aa" fill-opacity="0.7" />
+  <circle cx="252" cy="68" r="2" fill="#a1a1aa" fill-opacity="0.7" />
+
+  <!-- Precision audit reticle -->
+  <circle cx="200" cy="52" r="37" stroke="#71717a" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 4" />
+  <circle cx="200" cy="52" r="44" stroke="#a1a1aa" stroke-opacity="0.16" stroke-width="0.75" />
+  <line x1="60" y1="52" x2="340" y2="52" stroke="url(#gz-scan)" stroke-width="0.9" />
+
+  <!-- Hexagonal audit shield -->
+  <path
+    d="M200 22 L226 35 V57 C226 70 214.5 78.5 200 83 C185.5 78.5 174 70 174 57 V35 L200 22 Z"
+    fill="#18181b"
+    fill-opacity="0.92"
+    stroke="url(#gz-shield)"
+    stroke-width="1.6"
+  />
+  <path
+    d="M200 29 L219 38.5 V55.5 C219 64.5 210.5 71.2 200 74.8 C189.5 71.2 181 64.5 181 55.5 V38.5 L200 29 Z"
+    stroke="#71717a"
+    stroke-opacity="0.45"
+    stroke-width="0.9"
+  />
+
+  <!-- Zero-glosa verification mark -->
+  <path d="M191.5 52.5 L197.5 58.5 L210 45.5" stroke="#fafafa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 104" fill="none">
+  <defs>
+    <pattern id="cpq-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" stroke="#a1a1aa" stroke-opacity="0.09" stroke-width="0.75" />
+    </pattern>
+    <linearGradient id="cpq-metal" x1="80" y1="28" x2="320" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a1a1aa" />
+      <stop offset="50%" stop-color="#fafafa" />
+      <stop offset="100%" stop-color="#71717a" />
+    </linearGradient>
+    <linearGradient id="cpq-node" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafafa" />
+      <stop offset="100%" stop-color="#71717a" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="399" height="103" rx="8" fill="#121214" fill-opacity="0.5" stroke="#71717a" stroke-opacity="0.28" />
+  <rect x="1" y="1" width="398" height="102" rx="7.5" fill="url(#cpq-grid)" />
+
+  <!-- Corner blueprint ticks -->
+  <path d="M12 18V12H18 M382 12H388V18 M12 86V92H18 M382 92H388V86" stroke="#a1a1aa" stroke-opacity="0.45" stroke-width="1" />
+
+  <!-- Calibration rails (Configure -> Price -> Quote) -->
+  <line x1="64" y1="52" x2="336" y2="52" stroke="url(#cpq-metal)" stroke-opacity="0.55" stroke-width="1.2" />
+  <line x1="88" y1="22" x2="312" y2="22" stroke="#71717a" stroke-opacity="0.25" stroke-width="0.8" stroke-dasharray="2 4" />
+  <line x1="88" y1="82" x2="312" y2="82" stroke="#71717a" stroke-opacity="0.25" stroke-width="0.8" stroke-dasharray="2 4" />
+
+  <!-- Node 1: Configure (Modular Hexagon) -->
+  <g transform="translate(108 52)">
+    <polygon points="0,-20 17.3,-10 17.3,10 0,20 -17.3,10 -17.3,-10" fill="#18181b" stroke="#a1a1aa" stroke-width="1.35" />
+    <rect x="-6" y="-6" width="12" height="12" rx="1.5" stroke="#e4e4e7" stroke-width="1.15" />
+    <circle cx="0" cy="0" r="2" fill="#e4e4e7" />
+  </g>
+
+  <!-- Node 2: Price (Calibration Matrix) -->
+  <g transform="translate(200 52)">
+    <polygon points="0,-24 20.8,-12 20.8,12 0,24 -20.8,12 -20.8,-12" fill="#18181b" stroke="url(#cpq-metal)" stroke-width="1.55" />
+    <line x1="-9" y1="-6" x2="9" y2="-6" stroke="#a1a1aa" stroke-width="1.2" stroke-linecap="round" />
+    <line x1="-9" y1="0" x2="9" y2="0" stroke="#fafafa" stroke-width="1.2" stroke-linecap="round" />
+    <line x1="-9" y1="6" x2="9" y2="6" stroke="#a1a1aa" stroke-width="1.2" stroke-linecap="round" />
+    <circle cx="-3" cy="-6" r="2" fill="#fafafa" />
+    <circle cx="4" cy="0" r="2" fill="#fafafa" />
+    <circle cx="-1" cy="6" r="2" fill="#fafafa" />
+  </g>
+
+  <!-- Node 3: Quote (Precision Output Prism) -->
+  <g transform="translate(292 52)">
+    <polygon points="0,-20 17.3,-10 17.3,10 0,20 -17.3,10 -17.3,-10" fill="#18181b" stroke="#fafafa" stroke-width="1.45" />
+    <path d="M-6 2 L-1.5 6.5 L7.5 -4.5" stroke="#fafafa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Link ticks -->
+  <circle cx="154" cy="52" r="2.2" fill="#e4e4e7" />
+  <circle cx="246" cy="52" r="2.2" fill="#e4e4e7" />
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <pattern id="blueprint-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#e4e4e7" stroke-opacity="0.06" stroke-width="1" />
+      <path d="M 200 0 L 0 0 0 200" stroke="#a1a1aa" stroke-opacity="0.1" stroke-width="1.5" />
+    </pattern>
+    <radialGradient id="obsidian-glow" cx="50%" cy="48%" r="55%" fx="50%" fy="48%">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0.7" />
+      <stop offset="60%" stop-color="#18181b" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#121214" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="og-metal-main" x1="480" y1="90" x2="720" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafafa" />
+      <stop offset="35%" stop-color="#e4e4e7" />
+      <stop offset="68%" stop-color="#a1a1aa" />
+      <stop offset="100%" stop-color="#fafafa" />
+    </linearGradient>
+    <linearGradient id="og-metal-accent" x1="680" y1="100" x2="540" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafafa" />
+      <stop offset="55%" stop-color="#a1a1aa" />
+      <stop offset="100%" stop-color="#e4e4e7" />
+    </linearGradient>
+    <linearGradient id="og-text-metal" x1="300" y1="380" x2="900" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e4e4e7" />
+      <stop offset="35%" stop-color="#fafafa" />
+      <stop offset="70%" stop-color="#a1a1aa" />
+      <stop offset="100%" stop-color="#fafafa" />
+    </linearGradient>
+    <linearGradient id="og-sub-metal" x1="360" y1="490" x2="840" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#71717a" />
+      <stop offset="50%" stop-color="#e4e4e7" />
+      <stop offset="100%" stop-color="#71717a" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#121214" />
+  <rect width="1200" height="630" fill="url(#obsidian-glow)" />
+  <rect width="1200" height="630" fill="url(#blueprint-grid)" />
+
+  <rect x="28" y="28" width="1144" height="574" stroke="#a1a1aa" stroke-opacity="0.22" stroke-width="1" />
+  <path d="M28 60V28H60 M1140 28H1172V60 M28 570V602H60 M1140 602H1172V570" stroke="#e4e4e7" stroke-opacity="0.55" stroke-width="2" />
+
+  <line x1="600" y1="28" x2="600" y2="70" stroke="#71717a" stroke-opacity="0.35" stroke-width="1" />
+  <line x1="600" y1="560" x2="600" y2="602" stroke="#71717a" stroke-opacity="0.35" stroke-width="1" />
+
+  <g transform="translate(475 88) scale(2.5)">
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M49 8L13 28.8V45.4L44.2 63.4V74.8L13 56.8V71.2L50 92.6L87 71.2V42.8L76.6 48.8V65.2L55.8 77.2V68.6L49 72.5V60.2L23.4 45.4V34.8L41.8 24.2V45.4L49 49.5V8ZM25.2 35.8L34.6 41.2V30.4L25.2 35.8Z"
+      fill="url(#og-metal-main)"
+    />
+    <path
+      d="M55.8 11.9L66.2 17.9V62.4L55.8 68.4V11.9Z"
+      fill="url(#og-metal-accent)"
+    />
+  </g>
+
+  <text
+    x="600"
+    y="428"
+    text-anchor="middle"
+    fill="url(#og-text-metal)"
+    font-family="system-ui, sans-serif"
+    font-size="78"
+    font-weight="bold"
+    letter-spacing="10"
+  >SENS LABS</text>
+
+  <text
+    x="600"
+    y="482"
+    text-anchor="middle"
+    fill="url(#og-sub-metal)"
+    font-family="system-ui, sans-serif"
+    font-size="24"
+    font-weight="bold"
+    letter-spacing="13"
+  >SOFTWARE HOUSE</text>
+
+  <text
+    x="600"
+    y="546"
+    text-anchor="middle"
+    fill="#71717a"
+    font-family="system-ui, sans-serif"
+    font-size="14"
+    font-weight="bold"
+    letter-spacing="4"
+  >MICRO-SAAS B2B ENGINEERING HUB // SENSLABS.COM.BR</text>
+</svg>

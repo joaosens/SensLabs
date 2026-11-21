@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <polygon points="50,3 91,26.5 91,73.5 50,97 9,73.5 9,26.5" fill="#121214" />
+  <polygon points="50,3 91,26.5 91,73.5 50,97 9,73.5 9,26.5" stroke="#a1a1aa" stroke-width="2" />
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M49 12L17 30.5V46.5L44 62V72.5L17 57V70.5L50 89.5L83 70.5V44.5L73 50.3V64.5L55 75V67L49 70.5V58.5L26.5 45.5V36L41 27.6V46L49 50.5V12ZM28 36.5L35 40.5V32.5L28 36.5Z"
+    fill="#fafafa"
+  />
+  <path
+    d="M55.5 15.6L66 21.7V61.5L55.5 67.5V15.6Z"
+    fill="#e4e4e7"
+  />
+</svg>

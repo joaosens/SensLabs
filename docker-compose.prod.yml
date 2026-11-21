@@ -1,0 +1,28 @@
+services:
+  senslabs-hub:
+    build:
+      context: .
+      dockerfile_inline: |
+        FROM node:22-alpine AS builder
+        WORKDIR /app
+        COPY package*.json ./
+        RUN npm ci
+        COPY . .
+        RUN cp .env.prod .env.production && rm -f .env && npm run build
+
+        FROM caddy:2-alpine
+        COPY Caddyfile /etc/caddy/Caddyfile
+        COPY --from=builder /app/dist /srv
+    restart: unless-stopped
+    env_file:
+      - .env.prod
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:

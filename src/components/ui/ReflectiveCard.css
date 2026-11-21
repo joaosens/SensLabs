@@ -1,0 +1,278 @@
+.reflective-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: var(--rc-width);
+  min-height: var(--rc-height);
+  height: 100%;
+  max-width: 100%;
+  perspective: 900px;
+  color: var(--rc-ink);
+  font-family: var(--sl-font-sans, "IBM Plex Sans", sans-serif);
+  text-decoration: none;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.reflective-card--interactive {
+  cursor: pointer;
+}
+
+.reflective-card--interactive:focus-visible {
+  outline: 2px solid var(--sl-accent-titanium, #a1a1aa);
+  outline-offset: 4px;
+  border-radius: var(--rc-radius);
+}
+
+.reflective-card__body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--rc-height);
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--rc-radius);
+  background: var(--rc-base);
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(250, 250, 250, 0.08), transparent 55%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(18, 18, 20, 0.4) 100%);
+  box-shadow: var(--rc-shadow);
+  transform: translate3d(0, var(--rc-lift, 0px), 0) rotateX(var(--rc-rotate-x, 0deg)) rotateY(var(--rc-rotate-y, 0deg));
+  opacity: var(--rc-presence, 1);
+  isolation: isolate;
+  will-change: transform;
+}
+
+.reflective-card__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.reflective-card__fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(125deg, rgba(250, 250, 250, 0.07) 0%, rgba(161, 161, 170, 0.03) 40%, rgba(18, 18, 20, 0.7) 100%);
+  pointer-events: none;
+}
+
+.reflective-card__content {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
+  flex: 1;
+  height: 100%;
+  flex-direction: column;
+  padding: var(--rc-pad);
+}
+
+.reflective-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.reflective-card__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--rc-ink);
+  font-family: var(--sl-font-sans, "IBM Plex Sans", sans-serif);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.reflective-card__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  color: var(--rc-muted);
+  font-family: var(--sl-font-sans, "IBM Plex Sans", sans-serif);
+  font-size: 12px;
+}
+
+.reflective-card__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--rc-status);
+  box-shadow: 0 0 8px var(--rc-status);
+}
+
+.reflective-card__banner {
+  margin: 14px 0 12px;
+  overflow: hidden;
+  border-radius: 10px;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.reflective-card__banner-img {
+  display: block;
+  width: 100%;
+  max-height: 112px;
+  height: auto;
+  aspect-ratio: 400 / 104;
+  object-fit: contain;
+  margin-inline: auto;
+  pointer-events: none;
+}
+
+.reflective-card__identity {
+  margin-top: auto;
+}
+
+.reflective-card__name {
+  margin: 0;
+  color: var(--rc-ink);
+  font-family: var(--sl-font-sans, "IBM Plex Sans", sans-serif);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.reflective-card__role {
+  margin: 8px 0 0;
+  color: var(--rc-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.reflective-card__footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(161, 161, 170, 0.14);
+}
+
+.reflective-card__id {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.reflective-card__label {
+  color: var(--rc-muted);
+  font-family: var(--sl-font-sans, "IBM Plex Sans", sans-serif);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.reflective-card__value {
+  overflow: hidden;
+  color: var(--rc-ink);
+  font-family: var(--sl-font-sans, "IBM Plex Sans", sans-serif);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  line-height: 20px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reflective-card__tile {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--rc-tile-radius);
+  background: var(--rc-tile);
+  box-shadow: var(--rc-tile-shadow);
+  color: var(--rc-muted);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.reflective-card__arrow {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.reflective-card--interactive:hover .reflective-card__tile,
+.reflective-card--interactive:focus-visible .reflective-card__tile {
+  color: var(--rc-ink);
+}
+
+.reflective-card--interactive:hover .reflective-card__arrow,
+.reflective-card--interactive:focus-visible .reflective-card__arrow {
+  transform: translate(2px, -2px);
+}
+
+.reflective-card__tile::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow:
+    inset 0 0 0 1px var(--rc-tile-edge),
+    inset 0 1px 0 var(--rc-tile-highlight);
+  transition: box-shadow 0.2s ease;
+  pointer-events: none;
+}
+
+.reflective-card--interactive:hover .reflective-card__tile::after,
+.reflective-card--interactive:focus-visible .reflective-card__tile::after {
+  box-shadow:
+    inset 0 0 0 1px rgba(250, 250, 250, 0.32),
+    inset 0 1px 0 rgba(250, 250, 250, 0.24);
+}
+
+.reflective-card__rim {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  box-shadow:
+    inset 0 0 0 1px var(--rc-rim),
+    inset 0 1px 0 var(--rc-rim-highlight);
+  pointer-events: none;
+}
+
+@media (max-width: 480px) {
+  .reflective-card__content {
+    padding: 16px;
+  }
+
+  .reflective-card__name {
+    font-size: 19px;
+  }
+
+  .reflective-card__role {
+    font-size: 13px;
+  }
+
+  .reflective-card__value {
+    font-size: 12px;
+  }
+
+  .reflective-card__tile {
+    width: 38px;
+    height: 38px;
+  }
+}
