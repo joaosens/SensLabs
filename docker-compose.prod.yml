@@ -19,7 +19,9 @@ services:
     volumes:
       - caddy_data:/data
       - caddy_config:/config
-
+networks:
+  senslabs_net:
+    external: true
 volumes:
   caddy_data:
   caddy_config:

@@ -1,7 +1,6 @@
-{$APP_DOMAIN} {
+:80 {
     root * /srv
     encode zstd gzip
     file_server
     try_files {path} /index.html
-    tls {$ACME_EMAIL}
 }
