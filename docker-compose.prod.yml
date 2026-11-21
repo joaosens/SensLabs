@@ -14,6 +14,7 @@ services:
         COPY Caddyfile /etc/caddy/Caddyfile
         COPY --from=builder /app/dist /srv
     restart: unless-stopped
+    container_name: senslabs-hub
     env_file:
       - .env.prod
     volumes:
